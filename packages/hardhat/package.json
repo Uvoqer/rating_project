@@ -19,7 +19,7 @@
     "hardhat-verify": "hardhat verify",
     "lint": "eslint",
     "lint-staged": "eslint",
-    "test": "hardhat test --network hardhat --gas-stats",
+    "test": "hardhat test --network hardhat",
     "verify": "tsx scripts/runVerify.ts"
   },
   "devDependencies": {
